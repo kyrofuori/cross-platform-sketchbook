@@ -5,9 +5,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <Version>1.1.0</Version>
-    <Authors>raccoon-hero</Authors>
+    <Authors>kyrofuori</Authors>
     <Description>A class library with methods, that solves problems of Lab1, 2, and 3.</Description>
-    <RepositoryUrl>https://github.com/raccoon-hero/cross-platform-sketchbook/tree/main/page-4-vagrant</RepositoryUrl>
+    <RepositoryUrl>https://github.com/kyrofuori/cross-platform-sketchbook/tree/main/page-4-vagrant</RepositoryUrl>
   </PropertyGroup>
 
 </Project>

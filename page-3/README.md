@@ -20,7 +20,7 @@ Before you begin, ensure you have the following installed:
 1. **Clone the Repository:**
 
    ```bash
-   git clone https://github.com/raccoon-hero/cross-platform-sketchbook.git
+   git clone https://github.com/kyrofuori/cross-platform-sketchbook.git
    cd cross-platform-sketchbook/page-3
    ```
 

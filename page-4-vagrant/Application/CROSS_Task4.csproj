@@ -10,9 +10,9 @@
     <PackageOutput>./nupkg</PackageOutput>
     <Version>1.3.1</Version>
     <PackageId>KPetrachyk</PackageId>
-    <Authors>raccoon-hero</Authors>
+    <Authors>kyrofuori</Authors>
     <Description>A console application tool that helps interact with Lab1, 2, and 3.</Description>
-    <RepositoryUrl>https://github.com/raccoon-hero/cross-platform-sketchbook/tree/main/page-4-vagrant</RepositoryUrl>
+    <RepositoryUrl>https://github.com/kyrofuori/cross-platform-sketchbook/tree/main/page-4-vagrant</RepositoryUrl>
   </PropertyGroup>
 
   <ItemGroup>

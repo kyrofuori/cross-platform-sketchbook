@@ -14,7 +14,7 @@ Vagrant.configure("2") do |config|
      sudo apt-get update && sudo apt-get install -y dotnet-sdk-6.0
      sudo apt-get install -y git
      
-     git clone https://github.com/raccoon-hero/cross-platform-sketchbook.git
+     git clone https://github.com/kyrofuori/cross-platform-sketchbook.git
      cd cross-platform-sketchbook/page-5-auth0/Application
      dotnet run
   SHELL
